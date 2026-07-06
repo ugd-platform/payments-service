@@ -1,0 +1,12 @@
+repository: payments-service
+owner: ugd-platform/platform-team
+maintainers:
+- '@ugd-platform/platform-team'
+tier: Tier 2
+criticality: Medium
+dependencies:
+- platform-gitops
+- shared-actions
+consumers:
+- orders-service
+status: active

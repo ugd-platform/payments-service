@@ -1,0 +1,9 @@
+# Common ignores
+.DS_Store
+*.log
+.idea/
+.vscode/
+bin/
+obj/
+*.exe
+*.test
